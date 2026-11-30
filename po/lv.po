@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: caja-dropbox 1.28.0\n"
 "Report-Msgid-Bugs-To: https://mate-desktop.org\n"
 "POT-Creation-Date: 2021-03-05 20:22+0100\n"
-"PO-Revision-Date: 2026-11-19 09:18+0000\n"
+"PO-Revision-Date: 2026-11-30 08:57+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/mate-"
 "desktop/applications/caja-dropbox/lv/>\n"
@@ -24,7 +24,7 @@ msgid ""
 "Dropbox is the easiest way to share and store your files online. Want to "
 "learn more? Head to"
 msgstr ""
-"Dropbox ir vienkāršākais veids, kā koplietot un glabāt failus tiešsaistē. "
+"Dropbox ir vienkāršākais veids, kā koplietot un glabāt datnes tiešsaistē. "
 "Vēlaties uzzināt vairāk? Apmeklējiet"
 
 #: caja-dropbox.in:69
@@ -37,7 +37,7 @@ msgid ""
 "we will not be able to verify binary signatures."
 msgstr ""
 "Piezīme: python-gpg (Ubuntu 16.10 un vecākām versijām — python-gpgme) nav "
-"instalēts, tāpēc nevarēs pārbaudīt bināro failu parakstus."
+"instalēts, tāpēc nevarēs pārbaudīt bināro datņu parakstus."
 
 #: caja-dropbox.in:71
 msgid ""
@@ -50,7 +50,7 @@ msgstr ""
 #: caja-dropbox.in:72
 msgid "Downloaded binary does not match Dropbox signature, aborting install."
 msgstr ""
-"Lejupielādētais binārais fails neatbilst Dropbox parakstam; instalēšana tiek "
+"Lejupielādētā binārā datne neatbilst Dropbox parakstam; instalēšana tiek "
 "pārtraukta."
 
 #: caja-dropbox.in:73
@@ -87,7 +87,7 @@ msgstr "Caja Dropbox"
 
 #: data/caja-dropbox.desktop.in:4
 msgid "File Synchronizer For Mate"
-msgstr "Failu sinhronizētājs MATE vidē"
+msgstr "Datņu sinhronizētājs MATE vidē"
 
 #: data/caja-dropbox.desktop.in:5
 msgid "Installs and launches proprietary Dropbox cloud software"
@@ -96,4 +96,4 @@ msgstr "Instalē un palaiž patentēto Dropbox mākoņa programmatūru"
 #: data/caja-dropbox.desktop.in:12
 msgid "file;synchronization;sharing;collaboration;cloud;storage;backup;"
 msgstr ""
-"fails;sinhronizēšana;koplietošana;sadarbība;mākonis;krātuve;dublējums;file;synchronization;sharing;collaboration;cloud;storage;backup;"
+"datne;sinhronizēšana;koplietošana;sadarbība;mākonis;krātuve;dublējums;file;synchronization;sharing;collaboration;cloud;storage;backup;"
